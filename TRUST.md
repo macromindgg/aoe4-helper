@@ -40,9 +40,11 @@ Age of Empires IV made by MacroMindGG.
 | What | Where to | When |
 |---|---|---|
 | Your key, a random install id and a label like "PC-1a2b" (a short scramble, not your PC's name) | our licence server | when the app starts |
+| The app version only - to ask whether a feature is switched off for a moment while a fix is made | our licence server | every 15 minutes while the app runs |
 | A short summary of a finished game (civs, names, map, times, what to fix) and the **text** of your question - never your voice | our server, then the AI (Claude by Anthropic) | only with AI Helper on; reviews are kept 3 months |
-| Anonymous usage counts: which pages and features are used, how long the app runs, the app version, the kind of an error. Never names, chat or AI text, key presses, screenshots, file paths or your key | our licence server | while the app runs - off with Settings → App → *Share anonymous usage stats* |
-| Per-minute numbers of finished games (no names, no game ids) | our server | only with Settings → *Help improve win chance* on (off by default) |
+| Anonymous usage counts: which pages and features are used, how long the app runs, the app version, the kind of an error and where in the app's code it happened (file name and line). Never names, chat or AI text, key presses, screenshots, file paths or your key | our licence server | while the app runs - off with Settings → App → *Share anonymous usage stats* |
+| Finished games as anonymous numbers: per-minute totals, each civ and its age-up times, and for the map view the map name and where buildings stood / units were lost (no names, no profile or game ids) | our server | on by default since v27.0 - Settings → *Help improve win chance* turns it off (if you said no before, it stays off) |
+| Invites: your in-game name (so an inviter sees friends by name, and friends see who invited them) and that a game was finished | our licence server | only when you invite friends or came from an invite link |
 | An update check | GitHub | when the app starts |
 | Version, settings and your last alerts (+ a screenshot if you tick it) | our support bot | only when you press "Report a problem" |
 | Your match card | your Discord channel | only if you paste a Discord webhook |
