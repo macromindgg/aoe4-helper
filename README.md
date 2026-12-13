@@ -31,7 +31,7 @@ Optional, separate download: a **map add-on** (beta) with minimap tools, for pra
 
 1. Download the `.exe` from Releases and put it anywhere (your Desktop is fine).
 2. Double-click it. Windows will say **"Windows protected your PC"** - after every update, because the file isn't code-signed: click **More info → Run anyway**. Why, and how to check the file: [TRUST.md](TRUST.md).
-3. Get a free key from the link in the app (one key per PC), paste it in, and follow the 2-minute setup: it finds your minimap and villager panel by itself.
+3. Start it: the app makes your free key by itself. Then follow the 2-minute setup: it finds your minimap and villager panel by itself.
 
 Needs Windows 10 or 11 and the game at 1920×1080 or 2560×1440. Settings live in `%LOCALAPPDATA%\AoE4Helper`, so a new version never loses them.
 
