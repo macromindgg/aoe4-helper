@@ -11,6 +11,8 @@ It never reads the game's memory and never sends inputs. In a match it reads you
 
 **Download:** the latest `AoE4Helper-vXX.X.exe` under [Releases](../../releases). One file, no install (the spoken build steps download per build when you pick one). (The file is still called `AoE4Helper-vXX.X.exe` so updates keep working.)
 
+**Website:** https://macromindgg.com/?src=github · Deutsch https://macromindgg.com/de/?src=github · Français https://macromindgg.com/fr/?src=github · Español https://macromindgg.com/es/?src=github
+
 ## What it does
 
 - **Build order card** with a timer that follows your villager count, step by step, with your pace against the plan. Import any aoe4guides.com build, or make your own in the editor.
